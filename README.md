@@ -26,7 +26,7 @@ You can install the development version of cfTrunc like so:
 if (!require("devtools")){
     install.packages("devtools")
 }
-devtools::install_github("wwd007/cfTrunc")
+devtools::install_github("jqian-lab/cfTrunc")
 ```
 
 ## Example
