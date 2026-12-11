@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it using the metadata from this
+  file, and please also cite the methods paper listed under references.
+type: software
+title: "cfTrunc: Conformal Prediction for Truncated Time-to-Event Data"
+abstract: >-
+  An R package that generates prediction intervals using a conformal
+  prediction approach for time-to-event data subject to left, right, double
+  or sequential truncation, with or without right censoring. For
+  left-truncated data, restricted mean survival time is predicted with Cox,
+  accelerated failure time or random forest outcome models, and truncation
+  and censoring weights can come from marginal, Cox-type or random forest
+  models, allowing truncation and censoring that depend on covariates.
+  Right, double and sequential truncation support mean survival time
+  prediction with Cox or accelerated failure time outcome models.
+authors:
+  - family-names: Wang
+    given-names: Weidong
+    email: wang@umass.edu
+    affiliation: University of Massachusetts Amherst
+  - family-names: Betensky
+    given-names: Rebecca A.
+    affiliation: New York University
+  - family-names: Qian
+    given-names: Jing
+    email: qian@umass.edu
+    affiliation: University of Massachusetts Amherst
+version: 0.2.1
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/jqian-lab/cfTrunc"
+keywords:
+  - R
+  - conformal prediction
+  - prediction intervals
+  - survival analysis
+  - time-to-event data
+  - truncation
+  - censoring
+  - restricted mean survival time
+references:
+  - type: article
+    authors:
+      - family-names: Wang
+        given-names: Weidong
+      - family-names: Betensky
+        given-names: Rebecca A.
+      - family-names: Qian
+        given-names: Jing
+    title: "Conformal prediction for time-to-event outcomes"
+    journal: Biometrics
+    year: 2026
+    start: ujag210
+    doi: 10.1093/biomtc/ujag210
